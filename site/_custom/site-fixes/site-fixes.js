@@ -600,6 +600,43 @@
     },
     true
   );
+
+  // The opened menu scrolls on its own when it is taller than the room under the header's
+  // row (site-fixes.css): where it starts is measured when it opens and when the window
+  // changes (a phone turned sideways).
+  var nav = document.querySelector('.nav');
+  var menu = nav && nav.querySelector('.main_menu');
+  var button = nav && nav.querySelector('.mobile_btn');
+  if (!menu || !button) return;
+  var measure = function () {
+    if (!folded() || window.getComputedStyle(menu).display === 'none') return;
+    var top = menu.getBoundingClientRect().top;
+    var pad = parseFloat(window.getComputedStyle(nav).paddingBottom) || 0;
+    if (top > 0) nav.style.setProperty('--pfix-menu-top', Math.ceil(top + pad) + 'px');
+  };
+  // The menu button is a plain box: it says what it is and whether the menu is open, and
+  // works from the keyboard.
+  button.setAttribute('role', 'button');
+  button.setAttribute('tabindex', '0');
+  button.setAttribute('aria-label', 'Menu');
+  button.setAttribute('aria-expanded', 'false');
+  var opened = false;
+  button.addEventListener('click', function () {
+    opened = !opened;
+    button.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    // (The site's script shows the menu on this click; it is measured once it is showing.)
+    window.setTimeout(measure, 0);
+    window.setTimeout(measure, 450);
+  });
+  button.addEventListener('keydown', function (event) {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    button.click();
+  });
+  window.addEventListener('resize', measure);
+  window.addEventListener('orientationchange', function () {
+    window.setTimeout(measure, 300);
+  });
 })();
 
 /* Home hero video (.pfix-hero-video): YouTube shows a spinner, a play button and its logo

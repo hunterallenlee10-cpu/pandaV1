@@ -1039,6 +1039,15 @@ function noCommercial(doc, html, ed, changes) {
       unwrapped++;
     }
   }
+  // "Load this page ahead" hints for a removed page (two pages asked for /commercial-roofing/
+  // on every visit, which only redirects).
+  let hints = 0;
+  for (const l of findAll(doc, (c) => c.tagName === 'link' && /\b(?:prefetch|prerender)\b/i.test(attr(c, 'rel') || '') && removedHref(attr(c, 'href')))) {
+    if (!free(l)) continue;
+    ed.outer(l, '');
+    hints++;
+  }
+  if (hints) changes.push(`commercial: ${hints} prefetch hint(s) for removed pages taken out`);
   // The estimate forms' service list: "Commercial roofing".
   let options = 0;
   for (const o of findAll(doc, (c) => c.tagName === 'option' && /^commercial roofing$/i.test(clean(textOf(c))))) {
