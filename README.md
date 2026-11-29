@@ -273,6 +273,16 @@ Most of these problems are on the live site too.
   "Services" left for `/services/`, and the lists were styled to open on hover inside a menu that hides them), and
   now a tap opens each in place, as on phones; and on phones a second-level list (Roofing's, Solar Options') covered
   the entries under it, and now it opens in place and pushes them down.
+- **The opened menu behind the menu button** (every page, up to 1024 px; `custom/site-fixes/site-fixes.css` and
+  `site-fixes.js`): on phones a first-level list (Services', Financing's, About's) still floated as a card over the
+  entries after it, so with Services open a tap on Storm Damage, Financing, Service Areas, Reviews, About or the phone
+  button went to a link in the card instead (a tap on Financing's arrow opened `/roofing/`). Every list now opens in
+  place and pushes the rest down. The header is fixed to the top of the window, so a menu taller than the screen (a
+  phone held sideways, a tablet with a few lists open) ran off the bottom with nothing to scroll: the opened menu is
+  now at most as tall as the room under the header's row and scrolls on its own. The menu button has its 44 px tap
+  area at every folded size (it was 14 px wide from 769 px), says it is a button and whether the menu is open, and
+  works from the keyboard. Two pages (`/services/`, `/siding/`) also asked the browser to load the removed
+  `/commercial-roofing/` page ahead of time; those hints are gone (`scripts/lib/site-fixes.mjs`).
 - **Lead forms** (138 pages): "Unable to load review count" (the count needs the WordPress API) is now a link to the
   Reviews page. That includes the second form on a page, in "About Our Team", which showed "Unable to load review
   count" or "Based on 0 reviews!".

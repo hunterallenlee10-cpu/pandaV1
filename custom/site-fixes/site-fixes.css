@@ -1027,6 +1027,54 @@ a.bde-social-share-button:hover {
   }
 }
 
+/* The opened menu behind the menu button (up to 1024 px).
+   - On phones a first-level list (Services', Financing's, About's) floated as a card over the
+     entries after it: with Services open, Storm Damage to About and the phone button sat
+     under the card, so a tap meant for one of them went to a link in the card, and a long
+     list ran on over the page. Every list opens in place now and pushes the rest down, set
+     in a little.
+   - The header is fixed to the top of the window, so a menu taller than the screen (a
+     phone held sideways, or a few lists open) ran off the bottom with no way to reach the
+     rest. The opened menu is at most as tall as the room under the header's row and scrolls
+     on its own (--pfix-menu-top, where the menu starts, is measured by site-fixes.js; the
+     values here are the header's sizes without it).
+   - The menu button's 44 px tap area applies at every folded size (it was 14 px wide from
+     769 px). */
+@media (max-width: 1024.98px) {
+  .main_menu .ul .li .ul {
+    position: static;
+    width: 100%;
+    margin-top: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .main_menu .ul .li > .ul {
+    padding-left: 12px !important;
+  }
+  .nav .main_menu {
+    max-height: calc(100vh - var(--pfix-menu-top, 160px));
+    max-height: calc(100dvh - var(--pfix-menu-top, 160px));
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav .mobile_btn .Mobile-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .nav .mobile_btn:focus-visible {
+    outline: 2px solid #5a8a00;
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+}
+
 /* The header on phones (up to 768 px): a rule in every page stacked the header's row
    (.oxy-container-974-102 { display: block !important }), so the menu button sat under the
    logo, and the header was placed 46 px down, below a top bar of two lines (it is one). The
