@@ -454,7 +454,7 @@ export function launchReady(html, { pathname = '', siteDir = PATHS.site } = {}, 
     }
     const next = (pages.parentNode.childNodes || []).filter((c) => c.tagName)[(pages.parentNode.childNodes || []).filter((c) => c.tagName).indexOf(pages) + 1];
     if (!(next && hasClass(next, 'pfix-copyright')) && location(pages).endTag && !ed.overlaps(location(pages).endOffset, location(pages).endOffset + 1)) {
-      ed.replace(location(pages).endOffset, location(pages).endOffset, '<div class="pfix-copyright">© Panda Exteriors. All rights reserved.<br>Built and operated by <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px;color:inherit">Lee Enterprises Unlimited</a>.</div>');
+      ed.replace(location(pages).endOffset, location(pages).endOffset, '<div class="pfix-copyright">© Panda Exteriors. All rights reserved. <span style="display:block">Built and operated by <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px;color:inherit">Lee Enterprises Unlimited</a>.</span></div>');
       changes.push('footer: a copyright line');
     }
   }
