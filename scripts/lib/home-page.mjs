@@ -72,20 +72,24 @@ const subItem = (label, href) =>
   `<div class="oxy-container-840-100 oxy-container li"><a class="oxy-text-link-840-101 oxy-text-link Nav-Link Nav-Link-Hover" href="${esc(href)}" target="_self">\n${esc(label)}\n</a></div>`;
 // The two dropdowns beside Services, each for one kind of visitor: [label, address].
 // Financing: what a project costs and what comes with it. About: the company.
-// FAQs, Refer & Earn and the Panda Shop are in the footer (footer.mjs), as is the Media page.
+// Refer & Earn and FAQs were only in the footer; each is under the dropdown it belongs to.
+// Contact Us closes About's list. The Panda Shop, the offices (on Service Areas) and the Media
+// page (Blog and Podcast are here) stay in the footer (footer.mjs).
 const FINANCING = ['Financing', '/financing/'];
 const FINANCING_MENU = [
   ['Roofing Costs', '/roofing-costs/'],
   ['Offers', '/offers/'],
   ['Warranty', '/warranty/'],
+  ['Refer & Earn', '/referrals/'],
 ];
 const ABOUT_MENU = [
   ['Projects', '/past-projects/'],
   ['Careers', '/careers/'],
   ['Charity & Community', '/charity-and-community/'],
-  ['Contact Us', '/contact-us/'],
   ['Blog', '/blog/'],
   ['Podcast', '/podcast/'],
+  ['FAQs', '/faqs/'],
+  ['Contact Us', '/contact-us/'],
 ];
 const STORM = ['Storm Damage', '/storm-damage/'];
 
