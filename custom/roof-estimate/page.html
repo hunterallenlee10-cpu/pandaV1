@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Online Roof Estimate: See Your New Roof | Panda Exteriors</title>
+<meta name="description" content="Enter your address, see your new GAF roof in your color and pick a package. In our online areas you see your price and can buy online or book a video meeting; everywhere else we book your free inspection.">
+<link rel="canonical" href="https://pandaexteriors.com/roof-estimate/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Online Roof Estimate | Panda Exteriors">
+<meta property="og:description" content="See your new roof, pick a GAF package and get your estimate online.">
+<meta property="og:url" content="https://pandaexteriors.com/roof-estimate/">
+<meta property="og:site_name" content="Panda Exteriors">
+<meta name="theme-color" content="#14180f">
+<link rel="icon" href="/wp-content/uploads/2025/04/favicon-16x16-1.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/wp-content/uploads/2025/04/favicon-16x16-1.png">
+<link rel="preload" href="/wp-content/cache/fonts/1/google-fonts/fonts/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{{JSON_LD}}</script>
+<style>
+@font-face{font-family:Roboto;font-style:normal;font-weight:100 900;font-display:swap;src:url(/wp-content/cache/fonts/1/google-fonts/fonts/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2) format("woff2")}
+:root{--ink:#16190f;--ink2:#3d4436;--muted:#5d6457;--line:#dfe2d8;--cream:#f6f3ec;--panel:#fff;--dark:#14180f;--orange:#c2410c;--orange-hi:#a8370a;--orange-soft:#fff1e8;--lime:#9acd32;--lime-ink:#3f6212;--sky1:#cfe3f2;--sky2:#eef4f8;--r:16px;--sh:0 1px 2px rgba(20,24,15,.06),0 8px 24px rgba(20,24,15,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--ink);background:var(--cream)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--dark);color:#fff;padding:10px 14px;border-radius:8px;z-index:50}.skip:focus{top:12px}
+/* header */
+.rh{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.rh__in{max-width:1320px;margin:0 auto;height:64px;padding:0 clamp(14px,3vw,32px);display:flex;align-items:center;gap:16px}
+.rh__logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.rh__logo img{width:40px;height:44px;object-fit:contain}
+.rh__name{font-size:17px}
+.rh__back{margin-left:auto;font-size:15px;color:var(--ink2);text-decoration:none}
+.rh__back:hover{text-decoration:underline}
+.rh__call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+.rh__call svg{width:18px;height:18px}
+@media(max-width:720px){.rh__name,.rh__back{display:none}.rh__call{margin-left:auto}.rh__call span{display:none}.rh__call{width:44px;padding:0;justify-content:center}}
+/* app */
+.app{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,520px);gap:0;min-height:calc(100vh - 64px)}
+.stage{position:sticky;top:64px;align-self:start;height:calc(100vh - 64px);min-height:460px;background:linear-gradient(var(--sky1),var(--sky2) 64%,#dfe6dc 64%,#cfd9c8);display:flex;flex-direction:column;overflow:hidden}
+.views{display:flex;gap:6px;padding:14px 16px 0;z-index:2}
+.views button{border:0;background:rgba(255,255,255,.8);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;min-height:40px}
+.views button[aria-pressed="true"]{background:var(--dark);color:#fff}
+.pane{flex:1;min-height:0;display:none;padding:0 10px}
+.stage[data-view="house"] .pane.house{display:flex;align-items:flex-end;justify-content:center}
+.stage[data-view="layers"] .pane.layers{display:flex;align-items:center;justify-content:center}
+.pane svg{width:100%;height:100%;max-height:100%}
+.tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.4;max-width:min(78%,420px);z-index:2;box-shadow:var(--sh)}
+.tag b{display:block;font-size:15px}
+.tag span{color:var(--muted)}
+.stage[data-view="layers"] .tag{display:none}
+.lay{animation:lay .9s ease-out both}
+@keyframes lay{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.lay{animation:none}}
+.panel{background:var(--panel);padding:28px clamp(18px,3.2vw,44px) 120px;min-width:0;border-left:1px solid var(--line)}
+.steps{display:flex;gap:6px;list-style:none;margin:0 0 22px;padding:0;counter-reset:s}
+.steps li{flex:1;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border-top:4px solid var(--line);padding-top:8px}
+.steps li[aria-current="step"]{color:var(--ink);border-color:var(--orange)}
+.steps li.done{color:var(--ink2);border-color:var(--lime)}
+.panel h1,.panel h2.h{font-size:clamp(26px,3vw,34px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+.panel h1:focus,.panel h2.h:focus{outline:none}
+.lead{color:var(--ink2);margin:0 0 20px;font-size:17px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--orange-soft);color:var(--orange-hi);margin:0 0 14px}
+.chip.rep{background:#eef6dd;color:var(--lime-ink)}
+.chip .x{font-weight:500;color:var(--muted)}
+.f{display:block;font-size:14px;font-weight:600;margin:0 0 14px}
+.f input,.f select,.f textarea{display:block;width:100%;margin-top:6px;min-height:52px;padding:12px 14px;border:1.5px solid #c9cec2;border-radius:12px;background:#fff;font-size:17px;font-weight:400}
+.f textarea{min-height:88px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 3px rgba(194,65,12,.18)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row.zip{grid-template-columns:1fr 132px}
+@media(max-width:420px){.row{grid-template-columns:1fr}.row.zip{grid-template-columns:1fr 112px}}
+.opt-h{font-size:15px;font-weight:700;margin:22px 0 10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts.one{grid-template-columns:1fr}
+.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opt{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 14px;border:1.5px solid #c9cec2;border-radius:14px;background:#fff;cursor:pointer;min-height:56px;font-weight:700;font-size:15px;line-height:1.3}
+.opt small{font-weight:400;color:var(--muted);font-size:13px}
+.opt[aria-pressed="true"]{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange) inset;background:var(--orange-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 24px;border-radius:999px;border:0;background:var(--orange);color:#fff;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{background:var(--orange-hi)}
+.btn.wide{width:100%}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:#f3f4f1}
+.btn.dark{background:var(--dark)}
+.linkbtn{border:0;background:none;padding:0;color:var(--orange-hi);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.err{color:#b42318;font-weight:600;font-size:14px;margin:8px 0 0;min-height:0}
+.err:empty{display:none}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.proof div{font-size:13px;color:var(--muted);line-height:1.35}
+.proof b{display:block;color:var(--ink);font-size:15px}
+.note{font-size:13px;color:var(--muted);margin:14px 0 0}
+/* packages */
+.pk{display:block;width:100%;text-align:left;border:1.5px solid #c9cec2;border-radius:var(--r);background:#fff;padding:16px 16px 14px;margin:0 0 12px;cursor:pointer;position:relative}
+.pk[aria-pressed="true"]{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange) inset}
+.pk__top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pk__name{font-size:18px;font-weight:800}
+.pk__tag{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.pk__price{font-size:18px;font-weight:800;white-space:nowrap;color:var(--ink)}
+.pk__badge{position:absolute;top:-11px;right:14px;background:var(--dark);color:#fff;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.pk ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px;color:var(--ink2)}
+.pk li{position:relative;padding-left:22px;margin:4px 0}
+.pk li::before,.ticks li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--lime-ink);border-bottom:2.5px solid var(--lime-ink);transform:rotate(-45deg)}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #c9cec2;cursor:pointer}
+.sw button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--orange)}
+.swl{font-size:14px;color:var(--muted);margin:8px 0 0}
+.box{background:var(--cream);border-radius:var(--r);padding:16px 18px;margin:18px 0 0}
+.box h3{font-size:15px;margin:0 0 8px}
+.ticks{list-style:none;margin:0;padding:0;font-size:14px;color:var(--ink2)}
+.ticks li{position:relative;padding-left:22px;margin:5px 0}
+.plain{margin:0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.plain li{margin:4px 0}
+/* finish */
+.choice{display:grid;gap:12px;margin:6px 0 8px}
+.choice button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;width:100%;padding:18px 18px;border-radius:var(--r);border:1.5px solid #c9cec2;background:#fff;cursor:pointer}
+.choice button b{font-size:19px}
+.choice button span{font-size:14px;color:var(--muted)}
+.choice button.buy{background:var(--orange);border-color:var(--orange);color:#fff}
+.choice button.buy span{color:#ffe6d8}
+.choice button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--ink) inset}
+.sum{border:1.5px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 18px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
+.sum div+div{border-top:1px solid var(--line)}
+.sum b{text-align:right}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink2);margin:10px 0;line-height:1.45}
+.chk input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--orange)}
+.fine{font-size:13px;color:var(--muted);margin:12px 0 0}
+.done-ico{width:56px;height:56px;border-radius:50%;background:#eef6dd;display:grid;place-items:center;margin:0 0 14px}
+.done-ico svg{width:28px;height:28px;color:var(--lime-ink)}
+.next{counter-reset:n;list-style:none;margin:18px 0 0;padding:0}
+.next li{counter-increment:n;position:relative;padding:0 0 14px 44px}
+.next li::before{content:counter(n);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--dark);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+.next b{display:block}
+.preview{background:#fff7d6;border:1px solid #f0d56b;border-radius:10px;padding:10px 12px;font-size:13px;margin:16px 0 0}
+/* bottom bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(20,24,15,.08);padding:10px clamp(14px,3vw,32px) calc(10px + env(safe-area-inset-bottom))}
+.bar__in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.bar__p{flex:1;min-width:0;line-height:1.25}
+.bar__p b{display:block;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar__p span{font-size:13px;color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .btn{min-height:50px;padding:0 22px}
+.bar .back{background:#fff;color:var(--ink);border:1.5px solid #c9cec2;padding:0 16px}
+.bar[hidden]{display:none}
+@media(max-width:980px){
+  .app{grid-template-columns:1fr}
+  .stage{position:relative;top:0;height:min(42vh,340px);min-height:240px}
+  .panel{border-left:0;padding-top:22px}
+  .tag{left:10px;bottom:10px;padding:8px 10px;font-size:12px}
+  .tag b{font-size:14px}
+  .tag span{display:none}
+}
+@media(max-width:520px){.bar__p span{display:none}.bar .back{padding:0;width:50px;font-size:0}.bar .back::before{content:"\2190";font-size:22px}.bar__p b{font-size:15px;white-space:normal;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+body.has-bar .stage{height:calc(100vh - 64px - 74px)}
+@media(max-width:980px){body.has-bar .stage{height:min(42vh,340px)}body[data-step="2"] .stage{position:sticky;top:64px;z-index:6;height:200px;min-height:0;box-shadow:0 6px 14px rgba(20,24,15,.12)}body[data-step="2"] .views,body[data-step="2"] .tag{display:none}}
+/* static content */
+.info{background:var(--cream);padding:clamp(48px,7vw,88px) clamp(18px,4vw,40px)}
+.info.white{background:#fff}
+.info__in{max-width:1120px;margin:0 auto}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin:0 0 10px}
+.info h2{font-size:clamp(26px,3.2vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.info .sub{font-size:18px;color:var(--ink2);max-width:720px;margin:0 0 32px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none;margin:0;padding:0;counter-reset:h}
+.how li{counter-increment:h;background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
+.how li::before{content:counter(h);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin:0 0 12px}
+.how h3{margin:0 0 6px;font-size:18px}
+.how p{margin:0;color:var(--ink2);font-size:15px}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pkgs article{border:1.5px solid var(--line);border-radius:var(--r);padding:22px;background:#fff}
+.pkgs h3{margin:0;font-size:20px}
+.pkgs .t{color:var(--muted);margin:2px 0 12px;font-size:15px}
+.pkgs ul{margin:0;padding:0;list-style:none}
+.pkgs li{position:relative;padding-left:22px;margin:6px 0;font-size:15px;color:var(--ink2)}
+.pkgs li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--lime-ink);border-bottom:2.5px solid var(--lime-ink);transform:rotate(-45deg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+.two h3{margin:0 0 10px;font-size:19px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.revs figure{margin:0;background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
+.revs blockquote{margin:0 0 12px;font-size:15px;color:var(--ink2)}
+.revs figcaption{font-weight:700;font-size:14px}
+.revs .stars{color:#e8a200;letter-spacing:2px;font-size:15px;margin-bottom:8px}
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;padding:16px 36px 16px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:24px;font-weight:400;color:var(--orange)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin:0 0 16px;color:var(--ink2)}
+.cta-band{background:var(--dark);color:#fff;text-align:center;padding:clamp(44px,6vw,72px) 20px}
+.cta-band h2{margin:0 0 10px;font-size:clamp(26px,3vw,36px)}
+.cta-band p{margin:0 0 22px;color:#d7dccf}
+.cta-band .row2{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta-band .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.rf{background:#0e110a;color:#c9cfbf;font-size:14px;padding:28px clamp(18px,4vw,40px) 110px}
+.rf__in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.rf a{color:#fff}
+.rf nav{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.how,.pkgs,.revs,.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#panel">Skip to the estimate</a>
+<header class="rh">
+  <div class="rh__in">
+    <a class="rh__logo" href="/"><img src="/wp-content/uploads/2025/07/bighead-274x300.png" width="40" height="44" alt="Panda Exteriors home"><span class="rh__name">Panda Exteriors</span></a>
+    <a class="rh__back" href="/roofing/replacement/">How a Panda roof replacement works</a>
+    <a class="rh__call" href="tel:+18772138536" data-call><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span data-call-text>(877) 213-8536</span><b class="sr">Call Panda Exteriors</b></a>
+  </div>
+</header>
+<main>
+  <div class="app">
+    <section class="stage" id="stage" data-view="house" aria-label="Preview of your new roof">
+      <div class="views" role="group" aria-label="Preview">
+        <button type="button" data-v="house" aria-pressed="true">Your roof</button>
+        <button type="button" data-v="layers" aria-pressed="false">What's inside</button>
+      </div>
+      <div class="pane house"><svg id="house" viewBox="0 0 800 560" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Drawing of a house with the roof color you picked"></svg></div>
+      <div class="pane layers"><svg id="layers" viewBox="0 0 800 570" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Cutaway showing each layer of a Panda roof"></svg></div>
+      <div class="tag" id="tag"></div>
+    </section>
+    <section class="panel" id="panel" aria-live="polite">
+      <noscript><h1>Get your roof estimate</h1><p class="lead">The online estimate needs JavaScript. Call <a href="tel:+18772138536">(877) 213-8536</a> and we'll give you your estimate by phone.</p></noscript>
+    </section>
+  </div>
+
+  <section class="info white" aria-labelledby="how-h">
+    <div class="info__in">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-h">Your roof estimate in about two minutes</h2>
+      <p class="sub">Enter your address and we show your home with a new GAF roof in the color you pick. What happens next depends on where you live.</p>
+      <ol class="how">
+        <li><h3>Tell us where and what</h3><p>Your address, the size of your home and what's going on with your roof: storm damage, a leak, or a planned replacement.</p></li>
+        <li><h3>Pick your package and color</h3><p>Three complete GAF roof systems, each installed by a GAF-certified Panda crew. Change the color and watch your roof change.</p></li>
+        <li><h3>Buy online or book your visit</h3><p>Where we sell online, you see your price and can buy now or book a video meeting instead of a sales visit. Everywhere else, we book your free inspection.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="info" aria-labelledby="pk-h">
+    <div class="info__in">
+      <p class="eyebrow">Roof packages</p>
+      <h2 id="pk-h">Three complete GAF roof systems</h2>
+      <p class="sub">Every package is a full tear-off and replacement with GAF Timberline HDZ shingles. The difference is the warranty and the components underneath.</p>
+      <div class="pkgs">{{PACKAGES_HTML}}</div>
+      <div class="two">
+        <div><h3>Every Panda roof includes</h3><ul class="ticks">{{EVERY_HTML}}</ul></div>
+        <div><h3>What can change your price</h3><ul class="plain"><li>The exact size of your roof, confirmed by measurement</li><li>A steep roof, or a second layer of old shingles to remove</li><li>Rotten decking beyond the first two sheets</li><li>Skylights, chimneys and gutters you want replaced</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info white" aria-labelledby="rv-h">
+    <div class="info__in">
+      <p class="eyebrow">Reviews</p>
+      <h2 id="rv-h">What homeowners say about Panda</h2>
+      <div class="revs">{{REVIEWS_HTML}}</div>
+    </div>
+  </section>
+
+  <section class="info" aria-labelledby="faq-h">
+    <div class="info__in faq">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-h">Online roof estimate questions</h2>
+      {{FAQ_HTML}}
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-h">
+    <h2 id="cta-h">Ready to see your new roof?</h2>
+    <p>It takes about two minutes, and it's free.</p>
+    <div class="row2"><a class="btn" href="#panel" data-top>Get my roof estimate</a><a class="btn ghost" href="tel:+18772138536" data-call>Call (877) 213-8536</a></div>
+  </section>
+</main>
+<footer class="rf">
+  <div class="rf__in">
+    <span>&copy; Panda Exteriors. GAF Master Elite contractor.{{LICENSE_TEXT}}</span>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/roofing/replacement/">Roof replacement</a><a href="/storm-damage/">Storm damage</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-conditions/">Terms</a></nav>
+  </div>
+</footer>
+<div class="bar" id="bar" hidden>
+  <div class="bar__in">
+    <div class="bar__p"><b id="bar-main"></b><span id="bar-sub"></span></div>
+    <button type="button" class="btn back" id="back" aria-label="Back">Back</button>
+    <button type="button" class="btn" id="go">Continue</button>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+/* =====================================================================
+   SETTINGS. Markets, offices, packages and prices. Edit here, then run
+   `npm run update:estimate` (also run by `npm run update:site`).
+   ===================================================================== */
+var CONFIG={{CONFIG_JSON}};
+var LEADS={{LEADS_JSON}};
+
+/* Drawing data, from panda-roof-builder. */
+var PITCH={low:{name:"Low",mult:1.054,rise:.55},medium:{name:"Medium",mult:1.118,rise:.8},steep:{name:"Steep",mult:1.25,rise:1.1},vsteep:{name:"Very steep",mult:1.414,rise:1.4}};
+var COLORS=[["Charcoal","#3a3a39"],["Pewter Gray","#6c7379"],["Weathered Wood","#766d60"],["Barkwood","#6d5a46"],["Hickory","#654433"],["Shakewood","#a37d58"],["Mission Brown","#796f63"],["Hunter Green","#314b3d"],["Williamsburg Slate","#6a6e67"]];
+var TRIM=[["White","#f4f4f2"],["Brown","#4a3a2e"],["Black","#1d1d1d"]];
+var PRICING={lines:{hdz:{name:"GAF Timberline HDZ"}},packages:{}};
+CONFIG.packages.forEach(function(p){PRICING.packages[p.id]={premium:!!p.premium}});
+
+var $=function(id){return document.getElementById(id)};
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function svg(tag,at){var e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(var k in at)e.setAttribute(k,at[k]);return e}
+function money(n){return "$"+Math.round(n).toLocaleString("en-US")}
+var prevRoof=null;
+
+var KEY="panda-roof-estimate-v1";
+var S={step:0,street:"",zip:"",market:null,size:"medium",stories:2,need:"",pkg:"golden",color:0,trim:0,pitch:"medium",line:"hdz",vent:"ridge",gutters:"none",skylights:0,chimneys:0,finish:"",first:"",last:"",phone:"",email:"",city:"",when:"",pay:"",day:"",time:"",via:"video",notes:"",sms:false,em:false,done:null};
+var STEPS=["Address","Your home","Package","Finish"];
+
+function save(){try{var o={};for(var k in S)if(k!=="done")o[k]=S[k];sessionStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+function load(){try{var o=JSON.parse(sessionStorage.getItem(KEY)||"null");if(o)for(var k in o)if(k in S)S[k]=o[k]}catch(e){}}
+function track(name,extra){try{var d={event:name};if(extra)for(var k in extra)d[k]=extra[k];(window.dataLayer=window.dataLayer||[]).push(d)}catch(e){}}
+function isLive(){return (LEADS.liveHosts||[]).indexOf(location.hostname)>-1}
+
+/* ---------- where the address is: which market, which mode ---------- */
+function stateOf(z){
+  var n=+z.slice(0,3);
+  if(n>=206&&n<=219)return "MD";if(n===200||(n>=202&&n<=205))return "DC";if(n>=197&&n<=199)return "DE";
+  if(n>=70&&n<=89)return "NJ";if(n>=150&&n<=196)return "PA";if(n===201||(n>=220&&n<=246))return "VA";
+  if(n>=270&&n<=289)return "NC";if(n>=320&&n<=349)return "FL";if(n>=10&&n<=27)return "MA";if(n===5||(n>=100&&n<=149))return "NY";
+  return "";
+}
+function marketFor(zip){
+  var z3=zip.slice(0,3),st=stateOf(zip),i,m;
+  for(i=0;i<CONFIG.markets.length;i++){m=CONFIG.markets[i];if(m.zip3&&m.zip3.indexOf(z3)>-1)return m}
+  for(i=0;i<CONFIG.markets.length;i++){m=CONFIG.markets[i];if(m.states&&m.states.indexOf(st)>-1)return m}
+  if(CONFIG.confirmStates.indexOf(st)>-1)return {id:"confirm",mode:"confirm",name:st,state:st,phone:CONFIG.phone};
+  return {id:"off",mode:"off",name:"",state:st,phone:CONFIG.phone};
+}
+function mode(){return S.market?S.market.mode:""}
+function priced(){return mode()==="price"&&S.need!=="storm"&&S.need!=="claim"}
+function office(){return S.market&&S.market.office?CONFIG.offices[S.market.office]:null}
+function phoneNow(){var o=office();return o?o.phone:(S.market&&S.market.phone)||CONFIG.phone}
+function tel(p){return "tel:+1"+p.replace(/\D/g,"")}
+
+/* ---------- price ---------- */
+function pkgById(id){for(var i=0;i<CONFIG.packages.length;i++)if(CONFIG.packages[i].id===id)return CONFIG.packages[i];return CONFIG.packages[0]}
+function priceFor(id){
+  var sz=CONFIG.sizes[S.size],p=pkgById(id),per=p.perSq*(S.market&&S.market.priceFactor||1),r=CONFIG.round;
+  return {low:Math.floor(sz.sq[0]*per/r)*r,high:Math.ceil(sz.sq[1]*per/r)*r};
+}
+function rangeText(o){return money(o.low)+" to "+money(o.high)}
+
+/* ---------- small builders ---------- */
+function field(label,type,key,opts){
+  opts=opts||{};var l=el("label","f",label),i=document.createElement(type==="textarea"?"textarea":type==="select"?"select":"input");
+  if(type==="select"){opts.options.forEach(function(o){var x=el("option",null,o[1]);x.value=o[0];i.appendChild(x)})}
+  else if(type!=="textarea")i.type=type;
+  i.id="f-"+key;i.value=S[key]||"";if(opts.ac)i.autocomplete=opts.ac;if(opts.im)i.inputMode=opts.im;if(opts.max)i.maxLength=opts.max;if(opts.ph)i.placeholder=opts.ph;if(opts.req)i.required=true;
+  i.addEventListener("input",function(){S[key]=i.value;save()});i.addEventListener("change",function(){S[key]=i.value;save()});
+  l.appendChild(i);return l;
+}
+function options(parent,title,items,key,onPick,cls){
+  if(title)parent.appendChild(el("p","opt-h",title));
+  var g=el("div","opts"+(cls?" "+cls:""));g.setAttribute("role","group");if(title)g.setAttribute("aria-label",title);
+  items.forEach(function(it){var b=el("button","opt");b.type="button";b.appendChild(document.createTextNode(it.name));if(it.desc)b.appendChild(el("small",null,it.desc));
+    b.setAttribute("aria-pressed",String(String(S[key])===String(it.key)));
+    b.addEventListener("click",function(){S[key]=it.key;save();if(onPick)onPick(it.key);else render()});g.appendChild(b)});
+  parent.appendChild(g);return g;
+}
+function check(label,key){var l=el("label","chk"),c=document.createElement("input");c.type="checkbox";c.checked=!!S[key];c.id="f-"+key;c.addEventListener("change",function(){S[key]=c.checked;save()});l.appendChild(c);var s=el("span");s.innerHTML=label;l.appendChild(s);return l}
+function heading(p,text,tag){var h=el(tag||"h2","h",text);h.tabIndex=-1;p.appendChild(h);return h}
+function marketChip(p){
+  var m=S.market;if(!m)return;var c=el("p","chip"+(m.mode==="price"?"":" rep"));
+  var t=m.mode==="price"?m.name+": prices online":m.mode==="schedule"?"Your local office: "+CONFIG.offices[m.office].city+", "+CONFIG.offices[m.office].state:"We'll confirm we cover your street";
+  c.appendChild(document.createTextNode(t));var x=el("button","linkbtn x","Change address");x.type="button";x.style.marginLeft="6px";x.addEventListener("click",function(){go(0)});c.appendChild(x);p.appendChild(c);
+}
+
+/* ---------- step 0: address ---------- */
+function stepAddress(p){
+  heading(p,"Get your roof estimate","h1");
+  p.appendChild(el("p","lead","Enter your address to see your home with a new GAF roof. Where we sell online, you see your price right away. Everywhere else, we book your free inspection."));
+  var f=document.createElement("form");f.noValidate=true;f.autocomplete="on";
+  f.appendChild(field("Street address","text","street",{ac:"street-address",ph:"123 Main St"}));
+  var r=el("div","row zip");r.appendChild(field("City (optional)","text","city",{ac:"address-level2"}));r.appendChild(field("ZIP code","text","zip",{ac:"postal-code",im:"numeric",max:5,ph:"20708"}));f.appendChild(r);
+  var e=el("p","err");e.id="addr-err";f.appendChild(e);
+  var b=el("button","btn wide","See my roof");b.type="submit";f.appendChild(b);
+  f.addEventListener("submit",function(ev){ev.preventDefault();S.street=$("f-street").value.trim();S.zip=$("f-zip").value.replace(/\D/g,"").slice(0,5);S.city=$("f-city").value.trim();
+    if(S.street.length<4){e.textContent="Enter your street address.";$("f-street").focus();return}
+    if(S.zip.length!==5){e.textContent="Enter your 5-digit ZIP code.";$("f-zip").focus();return}
+    gate()});
+  p.appendChild(f);
+  var pr=el("div","proof");CONFIG.proof.forEach(function(x){var d=el("div");d.appendChild(el("b",null,x[0]));d.appendChild(document.createTextNode(x[1]));pr.appendChild(d)});p.appendChild(pr);
+  p.appendChild(el("p","note","Your address is used only to prepare your estimate. It never appears in a link."));
+}
+function gate(){
+  S.market=marketFor(S.zip);save();
+  track("gate_result",{market:S.market.id,mode:S.market.mode});
+  if(S.market.mode==="off"){S.step=0;renderOff();return}
+  go(1);
+}
+function renderOff(){
+  var p=$("panel");p.textContent="";steps(p,0);
+  heading(p,"We don't work in your area yet","h1");
+  p.appendChild(el("p","lead","Panda Exteriors installs roofs from local offices on the East Coast, and "+(S.zip?"ZIP code "+S.zip:"your area")+" is outside them for now. Leave your email and we'll tell you if that changes."));
+  var f=document.createElement("form");f.noValidate=true;f.appendChild(field("Email","email","email",{ac:"email"}));
+  var e=el("p","err");f.appendChild(e);var b=el("button","btn wide","Tell me when you serve my area");b.type="submit";f.appendChild(b);
+  f.addEventListener("submit",function(ev){ev.preventDefault();if(!/^\S+@\S+\.\S+$/.test(S.email)){e.textContent="Enter your email.";return}
+    send("waitlist",{},function(ok){p.textContent="";steps(p,0);heading(p,ok?"Thanks, you're on the list":"That didn't go through","h1");p.appendChild(el("p","lead",ok?"We'll email you if we start working in your area.":"Please try again later."));if(!ok)return;previewNote(p)})});
+  p.appendChild(f);var x=el("button","linkbtn","Try a different address");x.type="button";x.style.marginTop="16px";x.addEventListener("click",function(){go(0)});p.appendChild(x);
+  bar();focusHead();
+}
+
+/* ---------- step 1: your home ---------- */
+function stepHome(p){
+  marketChip(p);
+  heading(p,"Tell us about your home");
+  p.appendChild(el("p","lead",mode()==="price"?"Three quick questions and you'll see your price.":"Three quick questions so we come prepared."));
+  options(p,"What's going on with your roof?",CONFIG.needs.map(function(n){return {key:n[0],name:n[1],desc:n[2]}}),"need",null,"one");
+  options(p,"How big is your home?",Object.keys(CONFIG.sizes).map(function(k){return {key:k,name:CONFIG.sizes[k].label,desc:CONFIG.sizes[k].desc}}),"size");
+  options(p,"How many floors?",[{key:1,name:"One story"},{key:2,name:"Two or more"}],"stories",function(k){S.stories=+k;render()});
+  if(mode()==="price"&&(S.need==="storm"||S.need==="claim"))p.appendChild(el("p","box","With storm damage or a claim, the first step is a free inspection so the damage is documented before anything else. We'll book that for you instead of an online price."));
+}
+
+/* ---------- step 2: package ---------- */
+function stepPackage(p){
+  marketChip(p);
+  heading(p,"Pick your package and color");
+  p.appendChild(el("p","lead",priced()?"Your price range is for your home's size. We confirm the exact price after measuring.":"Pick what you'd like us to quote. Your price comes after your free inspection."));
+  CONFIG.packages.forEach(function(k){
+    var b=el("button","pk");b.type="button";b.setAttribute("aria-pressed",String(S.pkg===k.id));
+    if(k.featured)b.appendChild(el("span","pk__badge","Most chosen"));
+    var top=el("div","pk__top"),n=el("div");n.appendChild(el("span","pk__name",k.name));n.appendChild(el("span","pk__tag",k.tag));top.appendChild(n);
+    if(priced())top.appendChild(el("span","pk__price",rangeText(priceFor(k.id))));
+    b.appendChild(top);var ul=el("ul");k.points.forEach(function(x){ul.appendChild(el("li",null,x))});b.appendChild(ul);
+    b.addEventListener("click",function(){S.pkg=k.id;save();render()});p.appendChild(b)});
+  p.appendChild(el("p","opt-h","Shingle color"));
+  var sw=el("div","sw");sw.setAttribute("role","group");sw.setAttribute("aria-label","Shingle color");
+  COLORS.forEach(function(c,i){var b=el("button");b.type="button";b.style.background=c[1];b.setAttribute("aria-label",c[0]);b.title=c[0];b.setAttribute("aria-pressed",String(S.color===i));b.addEventListener("click",function(){S.color=i;save();render()});sw.appendChild(b)});
+  p.appendChild(sw);p.appendChild(el("p","swl",COLORS[S.color][0]+" · colors on screen are close, not exact"));
+  options(p,"Trim and gutters",TRIM.map(function(t,i){return {key:i,name:t[0]}}),"trim",function(k){S.trim=+k;render()},"three");
+  var bx=el("div","box");bx.appendChild(el("h3",null,"Every package includes"));var ul=el("ul","ticks");CONFIG.every.forEach(function(x){ul.appendChild(el("li",null,x))});bx.appendChild(ul);p.appendChild(bx);
+  if(priced())track("price_view",{market:S.market.id,pkg:S.pkg});
+}
+
+/* ---------- step 3: finish ---------- */
+function summary(p){
+  var k=pkgById(S.pkg),s=el("div","sum"),add=function(a,b){var d=el("div");d.appendChild(el("span",null,a));d.appendChild(el("b",null,b));s.appendChild(d)};
+  add("Home",S.street+(S.city?", "+S.city:"")+" "+S.zip);add("Package",k.name);add("Color",COLORS[S.color][0]+", "+TRIM[S.trim][0].toLowerCase()+" trim");
+  if(priced())add("Your price range",rangeText(priceFor(S.pkg)));p.appendChild(s);
+}
+function contact(f,needEmail){
+  var r=el("div","row");r.appendChild(field("First name","text","first",{ac:"given-name"}));r.appendChild(field("Last name","text","last",{ac:"family-name"}));f.appendChild(r);
+  f.appendChild(field("Mobile number","tel","phone",{ac:"tel",im:"tel"}));
+  f.appendChild(field(needEmail?"Email":"Email (optional)","email","email",{ac:"email"}));
+}
+function consents(f){
+  f.appendChild(check("Text me about my roof. Panda Exteriors may send automated texts to this number. Consent isn't required to buy. Msg &amp; data rates may apply. Reply STOP to cancel, HELP for help.","sms"));
+  f.appendChild(check("Email me about my roof and offers. Unsubscribe any time.","em"));
+}
+function contactError(needEmail,needLast){
+  if(!S.first.trim())return ["first","Enter your first name."];
+  if(needLast&&!S.last.trim())return ["last","Enter your last name."];
+  if(S.phone.replace(/\D/g,"").length<10)return ["phone","Enter a 10-digit mobile number."];
+  if((needEmail||S.email)&&!/^\S+@\S+\.\S+$/.test(S.email))return ["email","Enter a valid email."];
+  return null;
+}
+function days(){var out=[],d=new Date(),n=0;while(out.length<6&&n<14){d.setDate(d.getDate()+1);n++;var w=d.getDay();if(w===0)continue;out.push([d.toISOString().slice(0,10),d.toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})])}return out}
+function stepFinish(p){
+  marketChip(p);
+  if(priced())return finishPriced(p);
+  var o=office(),isConfirm=mode()==="confirm";
+  heading(p,S.need==="storm"||S.need==="claim"?"Book your free storm inspection":"Book your free roof inspection");
+  p.appendChild(el("p","lead",isConfirm?"We'll confirm we cover your street, then a Panda inspector calls to set a time.":"A Panda inspector from our "+o.city+" office checks your roof, photographs what they find and goes over your "+pkgById(S.pkg).name+" quote with you. Free, with no obligation."));
+  summary(p);
+  var f=document.createElement("form");f.noValidate=true;contact(f,false);
+  f.appendChild(field("Best time to reach you","select","time",{options:[["","Any time"],["morning","Morning"],["afternoon","Afternoon"],["evening","Evening"]]}));
+  consents(f);var e=el("p","err");f.appendChild(e);
+  var b=el("button","btn wide",isConfirm?"Request my free inspection":"Request my free inspection");b.type="submit";f.appendChild(b);
+  f.appendChild(el("p","fine","Prefer to talk now? Call "+phoneNow()+"."));
+  f.addEventListener("submit",function(ev){ev.preventDefault();var bad=contactError(false,false);if(bad){e.textContent=bad[1];$("f-"+bad[0]).focus();return}
+    submit("inspection",b)});
+  p.appendChild(f);
+}
+function finishPriced(p){
+  heading(p,"How do you want to go ahead?");
+  p.appendChild(el("p","lead","Buy your roof online, or skip the salesman and go over it with a Panda roof specialist on a video call."));
+  summary(p);
+  var c=el("div","choice"),b1=el("button","buy"),b2=el("button");b1.type=b2.type="button";
+  b1.appendChild(el("b",null,"Buy now"));b1.appendChild(el("span",null,"Order your "+pkgById(S.pkg).name+" roof. No payment today: we confirm your measurement and exact price first."));
+  b2.appendChild(el("b",null,"Skip the salesman: book a meeting"));b2.appendChild(el("span",null,"A short video or phone call at a time you pick. No one comes to your door."));
+  b1.setAttribute("aria-pressed",String(S.finish==="buy"));b2.setAttribute("aria-pressed",String(S.finish==="meet"));
+  b1.addEventListener("click",function(){S.finish="buy";save();render(true)});b2.addEventListener("click",function(){S.finish="meet";save();render(true)});
+  c.appendChild(b1);c.appendChild(b2);p.appendChild(c);
+  if(S.finish==="buy")buyForm(p);else if(S.finish==="meet")meetForm(p);
+  else p.appendChild(el("p","fine","Questions first? Call "+phoneNow()+"."));
+}
+function buyForm(p){
+  var f=document.createElement("form");f.noValidate=true;f.id="order";f.appendChild(el("h3","opt-h","Your order"));
+  contact(f,true);
+  f.appendChild(field("Street address","text","street",{ac:"street-address"}));
+  var r=el("div","row zip");r.appendChild(field("City","text","city",{ac:"address-level2"}));r.appendChild(field("ZIP code","text","zip",{ac:"postal-code",im:"numeric",max:5}));f.appendChild(r);
+  f.appendChild(field("When would you like it installed?","select","when",{options:[["","Choose one"],["asap","As soon as possible"],["30","Within a month"],["90","In 1 to 3 months"]]}));
+  f.appendChild(field("How do you plan to pay?","select","pay",{options:[["","Choose one"],["cash","Cash or check"],["finance","Financing"],["unsure","Not sure yet"]]}));
+  f.appendChild(field("Anything we should know? (optional)","textarea","notes",{ph:"Gate code, dogs, skylights, best time to measure"}));
+  consents(f);var e=el("p","err");f.appendChild(e);
+  var b=el("button","btn wide","Place my order");b.type="submit";f.appendChild(b);
+  f.appendChild(el("p","fine","Placing your order doesn't charge you anything. We call to confirm your roof's measurement, then send your exact price and your agreement to sign. Nothing is final until you sign it."));
+  f.addEventListener("submit",function(ev){ev.preventDefault();var bad=contactError(true,true);
+    if(!bad&&S.street.trim().length<4)bad=["street","Enter your street address."];
+    if(!bad&&String(S.zip).replace(/\D/g,"").length!==5)bad=["zip","Enter your 5-digit ZIP code."];
+    if(!bad&&!S.when)bad=["when","Pick when you'd like it installed."];
+    if(!bad&&!S.pay)bad=["pay","Pick how you plan to pay."];
+    if(bad){e.textContent=bad[1];$("f-"+bad[0]).focus();return}
+    var nm=marketFor(S.zip);if(nm.id!==S.market.id){S.market=nm;save();render();return}
+    submit("order",b)});
+  p.appendChild(f);setTimeout(function(){try{f.scrollIntoView({behavior:"smooth",block:"start"})}catch(x){}},30);
+}
+function meetForm(p){
+  var f=document.createElement("form");f.noValidate=true;f.id="meet";f.appendChild(el("h3","opt-h","Book your meeting"));
+  options(f,"How should we meet?",[{key:"video",name:"Video call",desc:"We look at your roof together"},{key:"phone",name:"Phone call"}],"via",function(){render(true)});
+  var ds=days();if(!S.day)S.day=ds[0][0];
+  f.appendChild(field("Day","select","day",{options:ds}));
+  f.appendChild(field("Time","select","time",{options:[["","Choose a time"],["morning","Morning, 9 to 12"],["afternoon","Afternoon, 12 to 4"],["evening","Evening, 4 to 7"]]}));
+  contact(f,S.via==="video");consents(f);var e=el("p","err");f.appendChild(e);
+  var b=el("button","btn wide dark","Request my meeting");b.type="submit";f.appendChild(b);
+  f.appendChild(el("p","fine","We'll text or email to confirm your time."));
+  f.addEventListener("submit",function(ev){ev.preventDefault();var bad=contactError(S.via==="video",false);if(!bad&&!S.time)bad=["time","Pick a time."];if(bad){e.textContent=bad[1];$("f-"+bad[0]).focus();return}submit("meeting",b)});
+  p.appendChild(f);setTimeout(function(){try{f.scrollIntoView({behavior:"smooth",block:"start"})}catch(x){}},30);
+}
+
+/* ---------- sending ---------- */
+function payload(kind){
+  var k=pkgById(S.pkg),o={kind:kind,source:"roof-estimate",market:S.market.id,mode:S.market.mode,office:S.market.office||"",need:S.need,homeSize:S.size,stories:S.stories,package:k.name,color:COLORS[S.color][0],trim:TRIM[S.trim][0],
+    firstName:S.first.trim(),lastName:S.last.trim(),phone:S.phone.trim(),email:S.email.trim(),street:S.street.trim(),city:S.city.trim(),zip:S.zip,
+    smsConsent:!!S.sms,emailConsent:!!S.em,page:location.pathname,sentAt:new Date().toISOString()};
+  if(priced()){var r=priceFor(S.pkg);o.priceLow=r.low;o.priceHigh=r.high}
+  if(kind==="order"){o.installWhen=S.when;o.pay=S.pay;o.notes=S.notes}
+  if(kind==="meeting"){o.via=S.via;o.day=S.day;o.time=S.time}
+  if(kind==="inspection"){o.bestTime=S.time}
+  try{var ft=JSON.parse(localStorage.getItem("pest-first-touch")||"null");if(ft)o.firstTouch=ft}catch(e){}
+  return o;
+}
+function send(kind,extra,cb){
+  var url=LEADS.endpoint;
+  if(!url){cb(!isLive(),true);return}
+  var body=payload(kind);for(var k in extra)body[k]=extra[k];
+  var opt={method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)};if(LEADS.noCors){opt.mode="no-cors";delete opt.headers}
+  fetch(url,opt).then(function(r){cb(LEADS.noCors||r.ok,false)}).catch(function(){cb(false,false)});
+}
+function submit(kind,btn){
+  btn.disabled=true;var t=btn.textContent;btn.textContent="Sending…";
+  var ref=(kind==="order"?"PX-":"PR-")+String(Date.now()).slice(-6);
+  track("contact_submit",{kind:kind,market:S.market.id});
+  send(kind,{ref:ref},function(ok,noEndpoint){
+    btn.disabled=false;btn.textContent=t;
+    if(!ok){track("lead_send_failed",{kind:kind});S.done={kind:"failed"};render.moved=true;render();toPanel();return}
+    if(kind==="order")track("order_requested",{market:S.market.id,pkg:S.pkg});
+    if(kind==="meeting")track("walkthrough_requested",{market:S.market.id,via:S.via});
+    if(kind==="inspection")track("generate_lead",{kind:"inspection",market:S.market.id});
+    else track("generate_lead",{kind:kind,market:S.market.id});
+    S.done={kind:kind,ref:ref,preview:noEndpoint};render.moved=true;render();toPanel();
+  });
+}
+function previewNote(p){if(!LEADS.endpoint&&!isLive())p.appendChild(el("p","preview","Preview: online requests aren't connected yet, so nothing was sent. On the live site this request goes to the Panda team."))}
+function stepDone(p){
+  var d=S.done,o=office();
+  if(d.kind==="failed"){heading(p,"Your request didn't reach us","h2");p.appendChild(el("p","lead","Something went wrong on our side. Please call "+phoneNow()+" and we'll take care of you."));var a=el("a","btn wide","Call "+phoneNow());a.href=tel(phoneNow());p.appendChild(a);var r=el("button","linkbtn","Try again");r.type="button";r.style.marginTop="14px";r.addEventListener("click",function(){S.done=null;render()});p.appendChild(r);return}
+  var ic=el("div","done-ico");ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';p.appendChild(ic);
+  var k=pkgById(S.pkg),steps=[];
+  if(d.kind==="order"){heading(p,"Order received, "+S.first.trim());p.appendChild(el("p","lead","Your order number is "+d.ref+". Nothing has been charged."));
+    steps=[["We confirm your measurement","A Panda roof specialist calls you to confirm your roof's size, from aerial measurements or a quick visit."],["You get your exact price and agreement","Your final "+k.name+" price, in writing, with your agreement to review and sign."],["We schedule your install","Pick your install date. Most roofs take one to two days."]]}
+  else if(d.kind==="meeting"){heading(p,"Meeting requested");p.appendChild(el("p","lead","We'll confirm your "+(S.via==="video"?"video":"phone")+" meeting for "+(days().filter(function(x){return x[0]===S.day})[0]||["",""])[1]+", "+S.time+"."));
+    steps=[["We confirm your time","By text or email."],["We go over your roof together","Your package, your color and your price, and any questions."],["You decide","Buy online when you're ready. No pressure and no door knock."]]}
+  else{heading(p,"Request received");p.appendChild(el("p","lead",o?"Your request is with our "+o.city+" office. Someone from the team calls you to set up your free inspection.":"We'll confirm we cover your street and call you to set up your free inspection."));
+    steps=[["We call to set a time","At the time that works for you."],["We inspect and photograph your roof","Inside the attic too, and we tell you honestly what we find."],["You get your quote","For the "+k.name+" package, or an insurance claim if there's storm damage."]]}
+  var ol=el("ol","next");steps.forEach(function(s){var li=el("li");li.appendChild(el("b",null,s[0]));li.appendChild(document.createTextNode(s[1]));ol.appendChild(li)});p.appendChild(ol);
+  previewNote(p);
+  var a=el("a","btn ghost wide","Questions? Call "+phoneNow());a.href=tel(phoneNow());a.style.marginTop="18px";p.appendChild(a);
+}
+
+/* ---------- frame ---------- */
+function steps(p,n){var ol=el("ol","steps");ol.setAttribute("aria-label","Steps");STEPS.forEach(function(s,i){var li=el("li",i<n?"done":"",s);if(i===n)li.setAttribute("aria-current","step");ol.appendChild(li)});p.appendChild(ol)}
+function canGo(){
+  if(S.step===1){if(!S.need){toast("Pick what's going on with your roof.");return false}}
+  return true;
+}
+function bar(){
+  var b=$("bar"),main=$("bar-main"),sub=$("bar-sub"),go=$("go"),back=$("back");
+  document.body.setAttribute("data-step",S.done?"done":String(S.step));
+  if(S.step===0||S.done||(S.step===3)){b.hidden=true;document.body.classList.remove("has-bar");return}
+  b.hidden=false;document.body.classList.add("has-bar");var k=pkgById(S.pkg);
+  if(S.step===2&&priced()){main.textContent=rangeText(priceFor(S.pkg));sub.textContent=k.name+" · exact price after measuring"}
+  else if(S.step===2){main.textContent=k.name;sub.textContent=COLORS[S.color][0]+" · priced after your free inspection"}
+  else{main.textContent=S.street||"Your home";sub.textContent=S.market&&S.market.mode==="price"?S.market.name+" · prices online":"Free inspection"}
+  go.textContent=S.step===2?(priced()?"Continue":"Book my inspection"):"Continue";
+  back.hidden=S.step===0;
+}
+function toast(msg){var e=$("toast");if(!e){e=el("div");e.id="toast";e.setAttribute("role","status");e.style.cssText="position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#14180f;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;z-index:60;max-width:90vw";document.body.appendChild(e)}e.textContent=msg;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){e.hidden=true},2600)}
+function focusHead(){var h=$("panel").querySelector("h1,h2.h");if(h&&render.moved)try{h.focus({preventScroll:true})}catch(e){}}
+function render(keep){
+  var p=$("panel"),y=window.scrollY;p.textContent="";
+  if(S.step>0&&!S.market){S.step=0}
+  if(S.done){steps(p,4);stepDone(p)}
+  else{steps(p,S.step);[stepAddress,stepHome,stepPackage,stepFinish][S.step](p)}
+  drawHouse();drawLayers();bar();
+  if(keep===true)window.scrollTo(0,y);else focusHead();
+  render.moved=false;
+}
+function toPanel(){var top=$("panel").getBoundingClientRect().top+window.scrollY-72;window.scrollTo({top:Math.max(0,window.innerWidth<=980?top-8:0),behavior:"smooth"})}
+function go(n){
+  if(n>S.step&&!canGo())return;
+  S.step=Math.max(0,Math.min(3,n));S.done=null;save();render.moved=true;render();
+  var top=$("panel").getBoundingClientRect().top+window.scrollY-72;if(window.scrollY>top||window.innerWidth<=980)window.scrollTo({top:Math.max(0,window.innerWidth<=980?top-8:0),behavior:"smooth"});
+  track("builder_step",{step:STEPS[S.step]});
+}
+$("go").addEventListener("click",function(){go(S.step+1)});
+$("back").addEventListener("click",function(){go(S.step-1)});
+[].forEach.call(document.querySelectorAll(".views button"),function(b){b.addEventListener("click",function(){$("stage").setAttribute("data-view",b.getAttribute("data-v"));[].forEach.call(document.querySelectorAll(".views button"),function(x){x.setAttribute("aria-pressed",String(x===b))})})});
+[].forEach.call(document.querySelectorAll("[data-top]"),function(a){a.addEventListener("click",function(e){e.preventDefault();window.scrollTo({top:0,behavior:"smooth"});setTimeout(function(){var i=$("f-street");if(i)i.focus({preventScroll:true})},400)})});
+
+/* ---------- drawing (from panda-roof-builder) ---------- */
+{{DRAW_JS}}
+
+/* ---------- start ---------- */
+load();
+try{var h=JSON.parse(sessionStorage.getItem("pest-start")||"null");sessionStorage.removeItem("pest-start");
+  if(h&&h.zip){S.street=h.street||S.street;S.zip=h.zip;if(h.city)S.city=h.city;S.done=null;S.market=marketFor(S.zip);save();if(S.market.mode==="off"){render();renderOff()}else{S.step=Math.max(1,Math.min(S.step,1));render.moved=true;render()}track("builder_view",{from:"entry"})}
+  else{render();track("builder_view",{from:"direct"})}
+}catch(e){render()}
+})();
+</script>
+</body>
+</html>

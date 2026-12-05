@@ -227,3 +227,11 @@ if (!only) {
 
 console.log(`${dryRun ? 'Would update' : 'Updated'} ${changed} of ${pages.length + (media ? 1 : 0) + newPages.length} page(s) in ${path.relative(ROOT, SITE) || '.'}/; ${copied} file(s) copied.`);
 for (const [k, n] of Object.entries(counts).sort((a, b) => b[1] - a[1])) console.log(`  ${String(n).padStart(3)} × ${k}`);
+
+// The online roof estimate and its entry points (header button, hero address box, phone bar),
+// last, so the pages the fixes above rewrote get them again (scripts/tools/roof-estimate.mjs).
+if (SITE_FIXES) {
+  const { spawnSync } = await import('node:child_process');
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'tools', 'roof-estimate.mjs'), ...(dryRun ? ['--dry-run'] : [])], { stdio: 'inherit' });
+  if (r.status) process.exitCode = r.status;
+}

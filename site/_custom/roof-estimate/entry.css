@@ -1,0 +1,35 @@
+/* Entry points into the online roof estimate (/roof-estimate/): the header button, the hero
+   address box and the phone bar. Added to every page by scripts/tools/roof-estimate.mjs. */
+.pest-hbtn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;margin-right:12px;border-radius:999px;background:#c2410c;color:#fff!important;font:700 16px/1.1 Roboto,system-ui,sans-serif;text-decoration:none!important;white-space:nowrap;transition:background .15s}
+.pest-hbtn:hover{background:#a8370a}
+a.pest-hbtn.pest-hbtn--menu{display:flex;width:100%;margin:0 0 10px;color:#fff!important;background:#c2410c!important;border:0!important}
+@media (max-width:1180px){.pest-hbtn:not(.pest-hbtn--menu){padding:0 16px;font-size:15px}}
+@media (max-width:991px){.pest-hbtn:not(.pest-hbtn--menu){display:none}}
+.pest-box{margin:0}
+.pest-box__t{margin:0 0 4px;font:800 21px/1.2 Roboto,system-ui,sans-serif;color:#16190f}
+.pest-box__s{margin:0 0 14px;font:400 15px/1.45 Roboto,system-ui,sans-serif;color:#4a5143}
+.pest-box label{display:block;margin:0 0 10px;font:600 14px/1.3 Roboto,system-ui,sans-serif;color:#16190f;text-align:left}
+.pest-box input{display:block;width:100%;box-sizing:border-box;margin:6px 0 0;min-height:52px;padding:12px 14px;border:1.5px solid #c9cec2;border-radius:12px;background:#fff;font:400 17px/1.2 Roboto,system-ui,sans-serif;color:#16190f}
+.pest-box input:focus{border-color:#16190f;outline:none;box-shadow:0 0 0 3px rgba(194,65,12,.2)}
+.pest-box__row{display:grid;grid-template-columns:1fr 120px;gap:10px}
+.pest-box__go{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin:4px 0 0;border:0;border-radius:999px;background:#c2410c;color:#fff;font:700 17px/1 Roboto,system-ui,sans-serif;cursor:pointer}
+.pest-box__go:hover{background:#a8370a}
+.pest-box__err{margin:8px 0 0;font:600 14px/1.3 Roboto,system-ui,sans-serif;color:#b42318}
+.pest-box__err:empty{display:none}
+.pest-box__fine{margin:10px 0 0;font:400 13px/1.4 Roboto,system-ui,sans-serif;color:#5d6457;text-align:center}
+.pest-bar{display:none}
+@media (max-width:767px){
+  .pest-bar{position:fixed;left:0;right:0;bottom:0;z-index:9990;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(20,24,15,.12);transform:translateY(110%);transition:transform .2s ease}
+  .pest-bar.is-on{transform:none}
+  .pest-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;font:700 16px/1 Roboto,system-ui,sans-serif;text-decoration:none!important}
+  .pest-bar__call{flex:0 0 auto!important;padding:0 18px;border:1.5px solid #16190f;color:#16190f!important;background:#fff}
+  .pest-bar__est{background:#c2410c;color:#fff!important}
+  .pest-bar svg{width:18px;height:18px}
+  body.pest-has-bar{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){.pest-bar{transition:none}}
+@media print{.pest-bar,.pest-hbtn{display:none!important}}
+
+/* The hero's own estimate button: the site's accessible orange (white text 5.2:1). */
+a[href="#pest-box"]{background:#c2410c!important;border-color:#c2410c!important;color:#fff!important}
+a[href="#pest-box"]:hover{background:#a8370a!important}

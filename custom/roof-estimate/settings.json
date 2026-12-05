@@ -1,0 +1,65 @@
+{
+  "about": "Settings for the online roof estimate at /roof-estimate/ and its entry points on the rest of the site (address box, header button, phone bar). Run `npm run update:estimate` after editing (`npm run update:site` runs it too).",
+  "phone": "(877) 213-8536",
+  "round": 500,
+  "markets": [
+    {"about": "Launch markets: prices shown online. ZIP prefixes are a first pass by county area; replace with Christian's approved county list.", "id": "nova", "name": "Northern Virginia", "state": "VA", "mode": "price", "zip3": ["201", "220", "221", "222", "223"]},
+    {"id": "pittsburgh", "name": "Pittsburgh", "state": "PA", "mode": "price", "zip3": ["150", "151", "152", "153", "156", "160"]},
+    {"id": "raleigh", "name": "Raleigh", "state": "NC", "mode": "price", "zip3": ["275", "276", "277"]},
+    {"id": "tampa", "name": "Tampa Bay", "state": "FL", "mode": "price", "zip3": ["335", "336", "337", "346"]},
+    {"about": "Rep markets: no prices; the free inspection goes to the local office.", "id": "laurel", "name": "Maryland and DC", "mode": "schedule", "office": "laurel", "states": ["MD", "DC"]},
+    {"id": "dover", "name": "Delaware", "mode": "schedule", "office": "dover", "states": ["DE"]},
+    {"id": "marlton", "name": "New Jersey", "mode": "schedule", "office": "marlton", "states": ["NJ"]},
+    {"id": "kop", "name": "Southeastern Pennsylvania", "mode": "schedule", "office": "kop", "zip3": ["189", "190", "191", "193", "194", "195", "196"]},
+    {"id": "charlotte", "name": "Charlotte", "mode": "schedule", "office": "charlotte", "zip3": ["280", "281", "282"]}
+  ],
+  "confirmStates": ["VA", "PA", "NC", "FL", "MA", "NY"],
+  "offices": {
+    "laurel": {"city": "Laurel", "state": "MD", "phone": "(240) 574-1048", "page": "/locations/laurel-md/"},
+    "dover": {"city": "Dover", "state": "DE", "phone": "(302) 358-2444", "page": "/locations/dover-de/"},
+    "marlton": {"city": "Marlton", "state": "NJ", "phone": "(856) 343-4146", "page": "/locations/marlton-nj/"},
+    "kop": {"city": "King of Prussia", "state": "PA", "phone": "(484) 224-7623", "page": "/locations/king-of-prussia-pa/"},
+    "charlotte": {"city": "Charlotte", "state": "NC", "phone": "(980) 223-5623", "page": "/locations/charlotte-nc/"}
+  },
+  "packages": [
+    {"id": "plus", "name": "Systems Plus", "tag": "Solid, warrantied protection", "perSq": 840, "points": ["GAF Timberline HDZ shingles", "GAF System Plus warranty", "5 year Panda workmanship"]},
+    {"id": "golden", "name": "HDZ Golden Pledge", "tag": "GAF's strongest warranty", "perSq": 997.5, "featured": true, "points": ["Everything in Systems Plus", "GAF Golden Pledge warranty", "25 year workmanship coverage, backed by GAF"]},
+    {"id": "pres", "name": "Presidential HDZ", "tag": "Our top of the line system", "perSq": 1043.7, "premium": true, "points": ["Everything in Golden Pledge", "Full GAF premium component system", "Premium underlayment and leak barrier"]}
+  ],
+  "pricesNote": "Per-square prices from the active Panda Exteriors Price Book in the Panda CRM (read Nov 23, 2026). Shown only in markets whose mode is \"price\".",
+  "sizes": {
+    "small": {"sq": [16, 22], "label": "Under 1,500 sq ft", "desc": "Smaller home"},
+    "medium": {"sq": [22, 30], "label": "1,500 to 2,500 sq ft", "desc": "Most homes"},
+    "large": {"sq": [30, 40], "label": "2,500 to 3,500 sq ft", "desc": "Larger home"},
+    "xl": {"sq": [40, 52], "label": "Over 3,500 sq ft", "desc": "Very large home"}
+  },
+  "needs": [
+    ["replace", "Planning a replacement", "Old roof, worn shingles, or just time"],
+    ["storm", "Storm or hail damage", "Missing shingles, dents, debris"],
+    ["leak", "A leak or water stain", "Ceiling spots, drips in the attic"],
+    ["claim", "Insurance claim already open", "You've filed and need a roofer"],
+    ["pricing", "Just pricing it out", "No rush, want to know the cost"]
+  ],
+  "every": ["Tear off of one layer of old shingles", "New drip edge, ridge cap and pipe boots", "Ridge vent ventilation", "First 2 sheets of new decking", "Permit, cleanup and haul away", "Install by a GAF-certified Panda crew"],
+  "proof": [["GAF Master Elite", "Certified roofing contractor"], ["4.8 on Google", "1,067 reviews (Laurel)"], ["10,000+ projects", "Completed"]],
+  "licenses": [],
+  "reviews": [
+    {"name": "Tracey Duval", "text": "They went above and beyond to ensure colors from existing structures matched the roofing! My raised beds and plants were protected and the clean up impeccable. Overjoyed with the results!"},
+    {"name": "Jennifer Raymond", "text": "From the first visit to inspect damage I was seeing, the team at Panda was very helpful and walked me through every step… Installation day was amazing."},
+    {"name": "Ernie D.", "text": "Panda Exteriors did an exceptional job from start to finish. Great scheduling, hard working folks, excellent materials, rapid completion and clean up, and follow up was superb! Highly recommended!"}
+  ],
+  "faq": [
+    ["How much does a new roof cost?", "It depends mostly on the size of your roof and the package you pick. In the areas where we sell online, the estimate shows your price range as soon as you pick a package. Everywhere else, your free inspection ends with a written quote. Either way, your exact price comes after we measure."],
+    ["Can I really buy a roof online?", "In our online areas, yes. Pick your package and color and place your order. Nothing is charged when you order: we confirm your measurement, then send your exact price and agreement to sign."],
+    ["Do I have to meet a salesperson?", "No. You can book a short video or phone meeting instead, at a time you pick, and go over your roof, package and price without anyone coming to your door."],
+    ["Will my insurance cover a new roof?", "If your roof has storm damage, it may. We inspect the roof, photograph the damage and meet your adjuster. Your insurance company decides what's covered."],
+    ["How long does a roof replacement take?", "Most homes are done in one to two days, depending on the weather and the size of the roof. The crew cleans up and hauls everything away."],
+    ["Do you do small repairs?", "We focus on full roof replacements. If your roof is past saving, or you're tired of patching it, that's what we do best."]
+  ],
+  "entry": {
+    "about": "Pages whose hero estimate form becomes the address box that starts the estimate. Office pages' phone bar dials the office.",
+    "heroPages": ["/", "/roofing/", "/roofing/replacement/", "/roofing/types/", "/storm-damage/", "/roofing-costs/", "/reviews/", "/financing/", "/warranty/", "/about/", "/faqs/", "/service-areas/", "/past-projects/", "/offers/", "/locations/laurel-md/", "/locations/dover-de/", "/locations/marlton-nj/", "/locations/king-of-prussia-pa/", "/locations/charlotte-nc/", "/locations/reston-va/", "/locations/tampa-fl/"],
+    "officePhones": {"/locations/laurel-md/": "(240) 574-1048", "/locations/dover-de/": "(302) 358-2444", "/locations/marlton-nj/": "(856) 343-4146", "/locations/king-of-prussia-pa/": "(484) 224-7623", "/locations/charlotte-nc/": "(980) 223-5623"},
+    "skipPages": ["/roof-estimate/", "/site-audit/"]
+  }
+}
